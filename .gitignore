@@ -1,0 +1,20 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+
+# Logs
+*.log
+game_log*.txt
+
+# Scratch / experiments
+hello.cpp
+
+# Screenshots (local desktop captures, not assets)
+screenshot.png
+shot*.png
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
